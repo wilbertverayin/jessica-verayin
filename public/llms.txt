@@ -1,0 +1,12 @@
+# Jessica Emil B. Compuesto, MD
+
+> Profile page of Jessica Emil B. Compuesto, MD, a physician and geologist.
+
+Licensed physician with prior residency training in Ophthalmology, experienced in outpatient, emergency and surgical cases, and in hospital and community healthcare including municipal health leadership.
+This is a personal profile page, not a medical service.
+
+## Pages
+- [Jessica Emil B. Compuesto, MD](https://jessica-verayin.visibleclinic.com/): Profile with about section and contact links
+
+## Related
+- [Visible Clinic](https://visibleclinic.com): Host site for the clinic web apps and profile pages
