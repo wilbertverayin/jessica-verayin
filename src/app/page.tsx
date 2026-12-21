@@ -1,7 +1,4 @@
 import Image from 'next/image';
-import Link from 'next/link';
-import { Mail, Phone, FileText } from 'lucide-react';
-import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader } from '@/components/ui/card';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
@@ -15,7 +12,7 @@ export default function Home() {
                 <div className="absolute inset-0 z-0">
                     <Image
                         src={heroImage.imageUrl}
-                        alt={heroImage.description}
+                        alt=""
                         fill
                         className="object-cover opacity-20"
                         data-ai-hint={heroImage.imageHint}
@@ -31,10 +28,11 @@ export default function Home() {
                          {heroImage && (
                             <Image
                                 src={heroImage.imageUrl}
-                                alt={heroImage.description}
+                                alt=""
                                 fill
                                 className="object-cover"
                                 data-ai-hint={heroImage.imageHint}
+                                priority
                             />
                         )}
                         <div className="absolute inset-0 bg-black/40"></div>
@@ -52,9 +50,6 @@ export default function Home() {
                             )}
                             <h1 className="font-headline text-4xl md:text-5xl font-bold">Jessica Emil B. Compuesto, MD</h1>
                             <p className="text-lg md:text-xl text-white/90 mt-1">Physician | Geologist</p>
-                             <Button variant="outline" className="mt-4 bg-white/20 text-white hover:bg-white/30 border-white/50 group">
-                                <FileText className="mr-2 h-4 w-4" /> CV
-                            </Button>
                         </div>
                     </CardHeader>
 
@@ -74,14 +69,7 @@ export default function Home() {
                         <div className="space-y-6">
                             <section id="contact">
                                 <h2 className="font-headline text-3xl text-primary mb-4">Get in touch</h2>
-                                <div className="space-y-4">
-                                    <Button asChild variant="outline" className="w-full justify-start text-left">
-                                        <Link href="mailto:jessica.compuesto@email.com"><Mail className="mr-3" /> Email</Link>
-                                    </Button>
-                                    <Button asChild variant="outline" className="w-full justify-start text-left">
-                                        <Link href="tel:+1234567890"><Phone className="mr-3" /> Phone</Link>
-                                    </Button>
-                                </div>
+                                <p className="text-base text-muted-foreground">Contact details coming soon.</p>
                             </section>
                         </div>
                     </CardContent>
